@@ -11,7 +11,7 @@ Swords from movies, anime, games and history, for collectors in the USA. Shop at
 
 Free returns within 30 days in the USA, and free shipping on orders over $600. Questions: support@iconicswords.com
 
-Collection guide: [iconicswords-ctrl.github.io](https://iconicswords-ctrl.github.io/)
+Collection guide: [iconicswords.github.io](https://iconicswords.github.io/)
 
 ## Find us
 
